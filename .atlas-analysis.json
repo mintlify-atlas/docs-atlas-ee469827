@@ -1,0 +1,110 @@
+{
+  "projectType": "api-service",
+  "projectName": "EazyWalls",
+  "projectDescription": "A REST API server for managing and serving wallpaper images with categories, search, and Cloudinary integration",
+  "theme": "palm",
+  "primaryColor": "#8B5CF6",
+  "lightColor": "#C4B5FD",
+  "darkColor": "#6D28D9",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "authentication"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/uploading-images",
+              "guides/deployment",
+              "guides/error-handling"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Wallpapers",
+            "pages": [
+              "api/wallpapers/get-wallpapers",
+              "api/wallpapers/upload-wallpaper",
+              "api/wallpapers/update-wallpaper",
+              "api/wallpapers/delete-wallpaper"
+            ]
+          },
+          {
+            "group": "Categories",
+            "pages": [
+              "api/categories/get-categories",
+              "api/categories/create-category",
+              "api/categories/update-category",
+              "api/categories/delete-category"
+            ]
+          },
+          {
+            "group": "Search",
+            "pages": [
+              "api/search/search-wallpapers"
+            ]
+          },
+          {
+            "group": "Featured & Trending",
+            "pages": [
+              "api/featured-trending/add-featured",
+              "api/featured-trending/remove-featured",
+              "api/featured-trending/add-trending",
+              "api/featured-trending/remove-trending"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Resources",
+        "groups": [
+          {
+            "group": "Reference",
+            "pages": [
+              "resources/data-models",
+              "resources/response-format",
+              "resources/changelog"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "RESTful API for wallpaper management",
+    "Category-based organization",
+    "Cloudinary integration for image storage",
+    "Featured and trending wallpapers",
+    "Full-text search functionality",
+    "Admin endpoints for content management"
+  ],
+  "publicApiSurface": [
+    "GET /api/v1/wallpaper",
+    "GET /api/v1/wallpaper/getNoFeatured",
+    "GET /api/v1/wallpaper/getNonTrending",
+    "GET /api/v1/category",
+    "GET /api/v1/search",
+    "POST /api/v1/admin/wallpaper",
+    "PATCH /api/v1/admin/wallpaper",
+    "PATCH /api/v1/admin/wallpaper/update",
+    "POST /api/v1/admin/category",
+    "PATCH /api/v1/admin/category",
+    "DELETE /api/v1/admin/category",
+    "POST /api/v1/admin/trending/add",
+    "PATCH /api/v1/admin/trending/remove",
+    "POST /api/v1/admin/featured/add",
+    "PATCH /api/v1/admin/featured/remove"
+  ]
+}
